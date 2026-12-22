@@ -368,102 +368,90 @@
     #channels { max-height: 620px; }
   }
 
-  /* Smart TV Dark Glass Presentation (matching reference photo) */
+  </style>
+
+<style id="salama-tv-fix">
+  body.tv-mode,
   body.tv-dark-theme {
     background: radial-gradient(circle at 35% 15%, #16324d 0%, #0b1826 55%, #070f18 100%) !important;
     color: #eaf4ff !important;
-    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   }
+  body.tv-mode header,
   body.tv-dark-theme header {
-    background: linear-gradient(180deg, rgba(22, 46, 70, 0.92), rgba(12, 26, 42, 0.95)) !important;
-    border: 1px solid rgba(125, 198, 255, 0.28) !important;
-    border-radius: 16px !important;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+    background: linear-gradient(180deg, rgba(22, 46, 70, 0.94), rgba(12, 26, 42, 0.96)) !important;
+    border-bottom: 2px solid rgba(125, 198, 255, 0.35) !important;
   }
-  body.tv-dark-theme .brand-logo-box {
-    background: #ffffff !important;
-    border-radius: 10px !important;
-    padding: 6px 12px !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35) !important;
+  body.tv-mode .panel,
+  body.tv-dark-theme .panel {
+    background: linear-gradient(180deg, rgba(16, 34, 53, 0.9), rgba(10, 22, 36, 0.94)) !important;
+    border-color: rgba(125, 198, 255, 0.28) !important;
+    color: #eaf4ff !important;
   }
-  body.tv-dark-theme .tv-header-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  body.tv-dark-theme .tv-header-title {
-    font-size: 24px;
-    font-weight: 700;
-    color: #ffffff;
-    letter-spacing: 0.2px;
-  }
-  body.tv-dark-theme .tv-header-sub {
-    font-size: 14px;
-    color: #9ec5e6;
-  }
-  body.tv-dark-theme .panel,
-  body.tv-dark-theme section,
-  body.tv-dark-theme .card {
-    background: linear-gradient(180deg, rgba(16, 34, 53, 0.88), rgba(10, 22, 36, 0.92)) !important;
-    border: 1px solid rgba(120, 190, 245, 0.22) !important;
-    color: #e6f2ff !important;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important;
-  }
-  body.tv-dark-theme input,
-  body.tv-dark-theme select {
-    background: rgba(7, 17, 28, 0.88) !important;
-    color: #eef7ff !important;
-    border: 1px solid rgba(125, 198, 255, 0.35) !important;
-  }
-  body.tv-dark-theme button {
-    background: linear-gradient(180deg, rgba(35, 76, 114, 0.9), rgba(20, 46, 72, 0.95)) !important;
+  body.tv-mode .panel h2,
+  body.tv-mode .list-head h2,
+  body.tv-mode .now,
+  body.tv-dark-theme .panel h2,
+  body.tv-dark-theme .list-head h2,
+  body.tv-dark-theme .now {
     color: #ffffff !important;
-    border: 1px solid rgba(135, 208, 255, 0.42) !important;
+    text-shadow: none !important;
   }
-  body.tv-dark-theme .channel,
-  body.tv-dark-theme .channel-item {
-    background: rgba(15, 33, 52, 0.78) !important;
-    border: 1px solid rgba(125, 198, 255, 0.2) !important;
-    color: #e9f4ff !important;
+  body.tv-mode .sub,
+  body.tv-mode .hint,
+  body.tv-mode #status,
+  body.tv-dark-theme .sub,
+  body.tv-dark-theme .hint,
+  body.tv-dark-theme #status {
+    color: #a6cae8 !important;
   }
-  body.tv-dark-theme .channel.active,
-  body.tv-dark-theme .channel:focus-visible,
-  body.tv-dark-theme button:focus-visible,
-  body.tv-dark-theme input:focus-visible,
-  body.tv-dark-theme select:focus-visible {
-    outline: 2px solid #59c3ff !important;
-    box-shadow: 0 0 0 3px rgba(89, 195, 255, 0.28), 0 0 18px rgba(89, 195, 255, 0.35) !important;
-    border-color: #7ad0ff !important;
+  body.tv-mode input[type=url],
+  body.tv-mode input[type=search],
+  body.tv-mode select,
+  body.tv-dark-theme input[type=url],
+  body.tv-dark-theme input[type=search],
+  body.tv-dark-theme select {
+    background: rgba(7, 17, 28, 0.9) !important;
+    color: #f0f8ff !important;
+    border-color: rgba(125, 198, 255, 0.4) !important;
   }
-  body.tv-dark-theme .tv-now-playing-bar {
-    margin-top: 12px;
-    padding: 12px 16px;
-    border-radius: 12px;
-    background: rgba(8, 19, 31, 0.82);
-    border: 1px solid rgba(125, 198, 255, 0.2);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+  body.tv-mode button,
+  body.tv-dark-theme button {
+    background: linear-gradient(180deg, rgba(35, 76, 114, 0.92), rgba(18, 42, 66, 0.96)) !important;
+    color: #ffffff !important;
+    border-color: rgba(135, 208, 255, 0.45) !important;
   }
-  body.tv-dark-theme .tv-now-title {
-    font-size: 18px;
-    font-weight: 700;
-    color: #ffffff;
-    text-transform: uppercase;
+  body.tv-mode button.primary,
+  body.tv-mode button.active,
+  body.tv-dark-theme button.primary,
+  body.tv-dark-theme button.active {
+    background: linear-gradient(180deg, #29a8ff 0%, #0b78cc 100%) !important;
+    border-color: #6bc6ff !important;
   }
-  body.tv-dark-theme .tv-now-meta {
+  body.tv-mode .channel,
+  body.tv-dark-theme .channel {
+    background: rgba(15, 33, 52, 0.85) !important;
+    color: #eef7ff !important;
+    border-color: rgba(125, 198, 255, 0.25) !important;
+  }
+  body.tv-mode .channel.selected,
+  body.tv-dark-theme .channel.selected {
+    background: linear-gradient(180deg, #29a8ff 0%, #0b78cc 100%) !important;
+    color: #ffffff !important;
+    border-color: #8ad4ff !important;
+  }
+  .tv-mode-btn {
+    margin-left: auto;
+    padding: 8px 14px;
     font-size: 13px;
-    color: #9ec5e6;
   }
-
 </style>
+
 </head>
 <body>
 <header>
   <div class="brand-wrap">
     <div class="brand-logo-box">
-      <img class="brand-logo" src="logo.png" alt="Salama IPTV Pro">
+      <img class="brand-logo" src="logo.png" onerror="this.onerror=null;this.src='data:image/png;base64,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';" alt="Salama IPTV Pro">
     </div>
     <p>Load an M3U playlist by URL or from a file and watch available streams.</p>
   </div>
@@ -839,47 +827,69 @@
 </script>
 
 
-<script>
+
+
+
+<script id="salama-tv-fix-js">
 (() => {
-  const isTvLandscape = () => window.matchMedia('(min-width: 960px) and (orientation: landscape)').matches;
-  const applyTvTheme = () => {
-    document.body.classList.toggle('tv-dark-theme', isTvLandscape());
-  };
-  applyTvTheme();
-  window.addEventListener('resize', applyTvTheme);
+  const STORAGE_KEY = 'salama_tv_mode_v1';
+  const headerWrap = document.querySelector('header .brand-wrap') || document.querySelector('header');
 
-  const header = document.querySelector('header .brand-wrap') || document.querySelector('header');
-  if (header && !document.getElementById('tvHeaderMeta')) {
+  function shouldDefaultTv() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved === 'on') return true;
+    if (saved === 'off') return false;
+    return window.innerWidth >= 900;
+  }
+
+  function applyMode(isTv) {
+    document.body.classList.toggle('tv-mode', isTv);
+    document.body.classList.toggle('tv-dark-theme', isTv);
+    const btn = document.getElementById('tvModeToggle');
+    if (btn) btn.textContent = isTv ? 'TV Mode: ON' : 'TV Mode: OFF';
+  }
+
+  if (headerWrap && !document.getElementById('tvModeToggle')) {
     const meta = document.createElement('div');
-    meta.id = 'tvHeaderMeta';
-    meta.className = 'tv-header-meta';
-    meta.innerHTML = '<div class="tv-header-title" id="tvHeaderTitle">Salama IPTV Pro TV</div><div class="tv-header-sub" id="tvHeaderSub">Remote Navigation Active</div>';
-    header.appendChild(meta);
+    meta.style.display = 'flex';
+    meta.style.flexDirection = 'column';
+    meta.style.gap = '2px';
+    meta.innerHTML = '<div style="font-size:20px;font-weight:800;color:#fff;">Salama IPTV Pro TV</div><div style="font-size:13px;color:#d6eeff;">Remote Navigation Ready</div>';
+    headerWrap.appendChild(meta);
+
+    const btn = document.createElement('button');
+    btn.id = 'tvModeToggle';
+    btn.type = 'button';
+    btn.className = 'tv-mode-btn';
+    btn.addEventListener('click', () => {
+      const next = !document.body.classList.contains('tv-mode');
+      localStorage.setItem(STORAGE_KEY, next ? 'on' : 'off');
+      applyMode(next);
+    });
+    headerWrap.appendChild(btn);
   }
 
-  const video = document.querySelector('video');
-  if (video && video.parentElement && !document.getElementById('tvNowPlayingBar')) {
-    const bar = document.createElement('div');
-    bar.id = 'tvNowPlayingBar';
-    bar.className = 'tv-now-playing-bar';
-    bar.innerHTML = '<div><div class="tv-now-title" id="tvNowTitle">NOW PLAYING: READY</div><div class="tv-now-meta" id="tvNowMeta">Select a channel or load an M3U playlist</div></div>';
-    video.parentElement.appendChild(bar);
-  }
+  applyMode(shouldDefaultTv());
 
-  const observer = new MutationObserver(() => {
-    const channels = document.querySelectorAll('.channel, .channel-item, [data-channel]');
-    const titleEl = document.getElementById('tvHeaderTitle');
-    if (titleEl && channels.length > 0) {
-      titleEl.textContent = 'Salama IPTV Pro TV — ' + channels.length + ' Channels Loaded';
+  // D-pad / arrow-key navigation across focusable controls & channel list
+  document.addEventListener('keydown', (e) => {
+    const active = document.activeElement;
+    if (e.key === 'f' || e.key === 'F') {
+      const vid = document.getElementById('video');
+      if (vid && vid.requestFullscreen) vid.requestFullscreen().catch(() => {});
     }
-    const active = document.querySelector('.channel.active, .channel-item.active, .playing');
-    const nowTitle = document.getElementById('tvNowTitle');
-    if (active && nowTitle) {
-      const label = (active.textContent || '').replace(/★|☆/g, '').trim();
-      if (label) nowTitle.textContent = 'NOW PLAYING: ' + label;
+    if (['ArrowDown', 'ArrowUp'].includes(e.key) && active && active.classList && active.classList.contains('channel')) {
+      const list = [...document.querySelectorAll('#channels .channel')];
+      const idx = list.indexOf(active);
+      if (idx >= 0) {
+        const next = list[e.key === 'ArrowDown' ? idx + 1 : idx - 1];
+        if (next) {
+          e.preventDefault();
+          next.focus();
+        }
+      }
     }
   });
-  observer.observe(document.body, { childList: true, subtree: true, attributes: true });
 })();
 </script>
 
